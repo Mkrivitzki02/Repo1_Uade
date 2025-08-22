@@ -1,0 +1,63 @@
+.acciones {
+    position: fixed;
+    right: 20px;
+    bottom: 100px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    z-index: 1000;
+}
+
+.accion-btn {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: rgba(255, 255, 255, 0.2);
+    border: none;
+    color: white;
+    font-size: 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.accion-btn:hover {
+    background-color: rgba(255, 255, 255, 0.3);
+    transform: scale(1.1);
+}
+
+.like-btn.active {
+    color: #ff4444;
+}
+
+.producto h3 {
+    font-size: 1.8rem;
+    margin-bottom: 10px;
+}
+
+.producto .precio {
+    font-size: 1.5rem;
+    color: #2ecc71;
+    margin: 10px 0;
+}
+
+.producto p {
+    font-size: 1.1rem;
+    margin-bottom: 15px;
+}
+
+/* Animaciones */
+@keyframes slideUp {
+    from {
+        transform: translateY(100%);
+    }
+    to {
+        transform: translateY(0);
+    }
+}
+
+.producto-content {
+    animation: slideUp 0.5s ease;
+}
